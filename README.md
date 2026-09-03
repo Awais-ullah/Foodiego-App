@@ -82,14 +82,14 @@ flutter run
 
 ## 📸 Screenshots
 
-Add your application screenshots here:
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/5c1f281c-7add-421a-983e-1b43647d7ace" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/afb78fe9-52b2-4c59-94ed-828dcb650d98" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/57a4a208-400f-4073-9cb1-cd5b56e48a86" />
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/7a16b15d-de5e-47e5-980d-ea33b188270d" />
 
-```markdown id="px1b1r"
-![Home Screen](screenshots/home.png)
-![Restaurant Screen](screenshots/restaurants.png)
-![Food Details](screenshots/food_details.png)
-![Cart Screen](screenshots/cart.png)
-![Checkout Screen](screenshots/checkout.png)
+
+
+
 ```
 
 ## 🎯 Purpose
